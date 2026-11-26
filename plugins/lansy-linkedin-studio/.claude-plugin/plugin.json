@@ -1,7 +1,7 @@
 {
   "name": "lansy-linkedin-studio",
   "displayName": "Lansy LinkedIn Studio",
-  "version": "0.3.0",
+  "version": "0.4.0",
   "description": "Lansy LinkedIn posts, carousels and single images, from an idea and the facts: the agent picks templates and pictures, checks the layout and hands back a Lansy Studio link to fine-tune. Sign in once in the browser.",
   "author": { "name": "Lansy" },
   "keywords": ["lansy", "linkedin", "carousel", "post"],
